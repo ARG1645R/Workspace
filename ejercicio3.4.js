@@ -1,0 +1,4 @@
+let texto = "JavaScript es difícil";
+
+console.log(texto.slice(14)); // difícil
+console.log(texto.replace("difícil", "poderoso"));
